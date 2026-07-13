@@ -1,5 +1,11 @@
 # @powersync/service-module-postgres-storage
 
+## 0.16.4
+
+### Patch Changes
+
+- @powersync/service-core@1.23.4
+
 ## 0.16.3
 
 ### Patch Changes
