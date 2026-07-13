@@ -1,5 +1,11 @@
 # test-client
 
+## 0.1.79
+
+### Patch Changes
+
+- @powersync/service-core@1.23.4
+
 ## 0.1.78
 
 ### Patch Changes

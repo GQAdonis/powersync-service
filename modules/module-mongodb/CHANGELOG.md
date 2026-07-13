@@ -1,5 +1,11 @@
 # @powersync/service-module-mongodb
 
+## 0.19.1
+
+### Patch Changes
+
+- @powersync/service-core@1.23.4
+
 ## 0.19.0
 
 ### Minor Changes

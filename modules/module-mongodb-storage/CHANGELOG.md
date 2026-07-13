@@ -1,5 +1,12 @@
 # @powersync/service-module-mongodb-storage
 
+## 0.18.4
+
+### Patch Changes
+
+- be14bfe: [MongoDB Storage V3] Tweak size estimates and chunking to use actual BSON sizes.
+  - @powersync/service-core@1.23.4
+
 ## 0.18.3
 
 ### Patch Changes

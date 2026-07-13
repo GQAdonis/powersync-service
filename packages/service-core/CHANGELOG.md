@@ -1,5 +1,7 @@
 # @powersync/service-core
 
+## 1.23.4
+
 ## 1.23.3
 
 ### Patch Changes
